@@ -1,0 +1,454 @@
+/*
+ * RESPONSIVE STYLESHEET
+ * Breakpoints: 1399, 1199, 991, 767, 575, 320
+ */
+
+/* =================================================================
+   Breakpoint 1: Large Desktops (max-width: 1399px)
+================================================================= */
+@media (max-width: 1399px) {
+  /* Adjust container padding for contact */
+  .contact .container {
+    padding: 100px 40px;
+  }
+
+  /* Adjust iframe width to prevent overflow */
+  .contact iframe {
+    width: 100%;
+  }
+
+  /* Adjust design content margin */
+  .design-content {
+    margin-left: 100px;
+  }
+}
+
+/* =================================================================
+   Breakpoint 2: Standard Laptops (max-width: 1199px)
+================================================================= */
+@media (max-width: 1199px) {
+  /* --- Typography --- */
+  h1 {
+    font-size: 90px;
+  }
+  h2 {
+    font-size: 55px;
+  }
+
+  /* --- Navbar --- */
+  .navlist li {
+    padding: 0 20px;
+  }
+
+  /* --- Banner --- */
+  .banner-content {
+    margin-left: 100px;
+  }
+
+  /* --- Design --- */
+  .design-content {
+    margin-left: 50px;
+  }
+
+  /* --- News --- */
+  .news .col-33 h2 {
+    margin-top: 40px;
+    font-size: 50px;
+  }
+
+  /* --- Testimonial --- */
+  .card-2 {
+    padding: 25px;
+  }
+}
+
+/* =================================================================
+   Breakpoint 3: Tablets - Landscape (max-width: 991px)
+================================================================= */
+@media (max-width: 991px) {
+  /* --- Typography --- */
+  h1 {
+    font-size: 70px;
+  }
+  h2 {
+    font-size: 48px;
+  }
+  h3 {
+    font-size: 22px;
+  }
+
+  /* --- General Layout --- */
+  .section-padding {
+    padding: 80px 0;
+  }
+
+  /* Stack 2-col, 3-col layouts */
+  .col-50,
+  .col-33 {
+    width: 100%;
+  }
+
+  /* Create 2x2 grid for 4-col layouts */
+  .col-25 {
+    width: 50%;
+    margin-bottom: 30px; /* Add spacing for stacked items */
+  }
+
+  /* --- Navbar (Mobile Menu) --- */
+  .navbar {
+    padding: 30px 0;
+  }
+
+  /* Show the hamburger menu icon */
+  .navbarTogglar {
+    display: block;
+    font-size: 24px;
+    cursor: pointer;
+  }
+
+  /* Hide the desktop nav items */
+  .navitems {
+    /* Style for the mobile dropdown */
+    display: none; /* This will be toggled by JS */
+    position: absolute;
+    top: 100%; /* Position right below the navbar */
+    left: 0;
+    width: 100%;
+    background-color: #ffffff;
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+    padding: 10px 0;
+  }
+
+  /* This class would be added with JavaScript on icon click */
+  .navitems.show {
+    display: block;
+  }
+
+  /* Stack the nav list vertically */
+  .navlist {
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+  }
+
+  .navlist li {
+    padding: 10px 0;
+    width: 100%;
+    text-align: center;
+  }
+
+  .navlist a {
+    display: block;
+    width: 100%;
+    padding: 15px 0;
+  }
+
+  /* --- Banner --- */
+  /* Adjust margin-top to account for navbar height */
+  .banner {
+    margin-top: 105px; /* Adjust this value to match navbar's height */
+    height: calc(100vh - 105px);
+  }
+
+  /* Center banner content */
+  .banner-content {
+    margin-left: 0;
+    text-align: center;
+    padding: 0 15px;
+  }
+
+  .banner-content h1 {
+    max-width: 100%;
+  }
+
+  /* --- About --- */
+  .about .row {
+    flex-direction: column-reverse; /* Put image on top */
+  }
+  .about-left {
+    margin-top: 30px;
+    text-align: center;
+  }
+
+  /* --- Service --- */
+  .service h2 {
+    margin-bottom: 30px;
+  }
+  .card {
+    margin-bottom: 20px;
+  }
+
+  /* --- Gallery --- */
+  .photo-sec {
+    flex-direction: column;
+    gap: 20px;
+  }
+  .img-2 {
+    max-height: 400px; /* Reset max-height */
+  }
+
+  /* --- Design --- */
+  .design {
+    margin: 80px 0;
+  }
+  .design-content {
+    margin-left: 0;
+    text-align: center;
+    padding: 0 15px;
+  }
+  .design-content h2,
+  .design-content p {
+    max-width: 100%;
+  }
+
+  /* --- News --- */
+  .news .row {
+    text-align: center;
+  }
+  .news .col-33 h2 {
+    text-align: center;
+    margin-top: 30px;
+  }
+  .news-btn {
+    margin: 20px auto 0;
+  }
+  .col-33 {
+    margin-bottom: 20px;
+  }
+  .n-f-col {
+    margin-top: 0; /* Reset negative margin */
+  }
+
+  /* --- Testimonial --- */
+  .testimonial {
+    padding: 80px 0;
+  }
+  .card-2 {
+    margin-bottom: 30px;
+  }
+
+  /* --- Contact --- */
+  .contact .container {
+    padding: 80px 30px;
+  }
+  .contact .col-50 {
+    margin-bottom: 30px;
+  }
+  .contact iframe {
+    height: 400px; /* Reduce map height */
+  }
+
+  /* --- Footer --- */
+  .footer .col-25 {
+    text-align: center;
+    margin-bottom: 40px;
+  }
+  .footer p {
+    max-width: 100%;
+  }
+  .icons {
+    justify-content: center;
+    margin-bottom: 15px;
+  }
+}
+
+/* =================================================================
+   Breakpoint 4: Smartphones - Landscape (max-width: 767px)
+================================================================= */
+@media (max-width: 767px) {
+  /* --- Typography --- */
+  h1 {
+    font-size: 50px;
+  }
+  h2 {
+    font-size: 40px;
+  }
+  p {
+    font-size: 16px;
+  }
+
+  /* --- General Layout --- */
+  .section-padding {
+    padding: 60px 0;
+  }
+
+  /* Stack all columns */
+  .col-25 {
+    width: 100%;
+  }
+
+  /* --- Navbar --- */
+  .navbar {
+    padding: 25px 0;
+  }
+  .container-2 {
+    padding: 0 20px;
+  }
+
+  /* --- Banner --- */
+  .banner {
+    margin-top: 95px; /* Adjust for navbar */
+    height: calc(100vh - 95px);
+  }
+  .slider-button {
+    bottom: -27px; /* Position half-way out */
+    left: 50%; /* Center horizontally */
+    transform: translateX(-50%);
+  }
+
+  /* --- Buttons --- */
+  .btn {
+    padding: 18px 45px;
+  }
+  .banner-btn {
+    font-size: 20px;
+  }
+  .service-btn {
+    width: 220px;
+    padding: 15px 60px;
+  }
+
+  /* --- Gallery --- */
+  .gallery {
+    padding: 60px 0 100px;
+  }
+  .gallery-content {
+    margin-bottom: 50px;
+  }
+  .slider-button-2 {
+    bottom: -27px; /* Position half-way out */
+    left: 50%; /* Center horizontally */
+    transform: translateX(-50%);
+  }
+
+  /* --- Design --- */
+  .design {
+    margin: 60px 0;
+    height: 300px; /* Allow more height for text */
+    display: flex; /* Use flex to center content */
+    align-items: center;
+  }
+
+  /* --- Testimonial --- */
+  .testimonial {
+    padding: 60px 0;
+  }
+
+  /* --- Contact --- */
+  .contact .container {
+    padding: 60px 20px;
+  }
+}
+
+/* =================================================================
+   Breakpoint 5: Smartphones - Portrait (max-width: 575px)
+================================================================= */
+@media (max-width: 575px) {
+  /* --- Typography --- */
+  h1 {
+    font-size: 42px;
+  }
+  h2 {
+    font-size: 34px;
+    line-height: 1.2;
+  }
+  .siz30 {
+    font-size: 24px;
+  }
+
+  /* --- General Layout --- */
+  .container,
+  .container-2 {
+    padding: 0 20px;
+  }
+
+  /* --- Navbar --- */
+  .navbar {
+    padding: 20px 0;
+  }
+
+  /* --- Banner --- */
+  .banner {
+    margin-top: 85px; /* Adjust for navbar */
+    height: calc(100vh - 85px);
+  }
+  .banner-btn {
+    padding: 15px 40px;
+  }
+
+  /* --- Buttons --- */
+  .btn {
+    padding: 15px 35px;
+    font-size: 16px;
+  }
+  .service-btn {
+    width: 100%;
+    max-width: 240px;
+  }
+
+  /* --- Service --- */
+  .card figure {
+    width: 70px;
+  }
+
+  /* --- Testimonial --- */
+  .card-2 {
+    padding: 25px;
+  }
+  .card-2 figure {
+    width: 100px;
+  }
+
+  /* --- Contact --- */
+  .contact .container {
+    padding: 60px 10px;
+  }
+  .contact iframe {
+    height: 300px;
+  }
+  input[type="submit"] {
+    width: 100%;
+  }
+
+  /* --- Footer --- */
+  .footer-list {
+    text-align: center;
+  }
+}
+
+/* =================================================================
+   Breakpoint 6: Small Smartphones (max-width: 320px)
+================================================================= */
+@media (max-width: 320px) {
+  /* --- Typography --- */
+  h1 {
+    font-size: 32px;
+  }
+  h2 {
+    font-size: 28px;
+  }
+
+  /* --- Banner --- */
+  .banner-content {
+    padding: 0 10px;
+  }
+  .banner-btn {
+    padding: 12px 30px;
+    font-size: 18px;
+  }
+  .slider-button {
+    width: 100%;
+    justify-content: center;
+  }
+
+  /* --- Design --- */
+  .design-content {
+    padding: 0 10px;
+  }
+
+  /* --- Gallery --- */
+  .slider-button-2 {
+    width: 100%;
+    justify-content: center;
+  }
+}
